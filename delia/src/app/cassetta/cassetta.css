@@ -1,0 +1,15 @@
+:host {
+  /* contenitore verticale verde militare */
+  display: flex;
+  align-items: center;     /* centra verticalmente il contenuto */
+  width: 100%;
+  height: 56px;            /* altezza del rettangolo */
+  background: #d3af61;     /* giallo scuro */
+  color: #111;
+  padding: 10px 14px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  box-sizing: border-box;
+  margin: 0;                /* la distanza è gestita dal gap del contenitore */
+}
+

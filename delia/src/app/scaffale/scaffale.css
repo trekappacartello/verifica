@@ -1,0 +1,12 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;               /* CREA DISTANZA: spazio verticale tra le cassette */
+  width: 320px;
+  max-height: 80vh;
+  background: #bbc58b;     /* verde militare */
+  padding: 16px;
+  border-radius: 8px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
