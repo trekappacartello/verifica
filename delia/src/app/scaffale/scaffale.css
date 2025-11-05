@@ -1,12 +1,12 @@
-:host {
+/*:host {
   display: flex;
   flex-direction: column;
-  gap: 16px;               /* CREA DISTANZA: spazio verticale tra le cassette */
+  gap: 16px;               
   width: 320px;
   max-height: 80vh;
-  background: #bbc58b;     /* verde militare */
+  background: #bbc58b;     
   padding: 16px;
   border-radius: 8px;
   box-sizing: border-box;
   overflow-y: auto;
-}
+}*/
